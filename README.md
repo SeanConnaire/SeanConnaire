@@ -5,7 +5,7 @@
 
 I am a statistics and data science graduate with a strong mathematical background and an interest in applying statistical methods to real-world problems.
 
-I hold an MSc in Statistics with Data Science (Distinction) from the University of Edinburgh and a First Class Honours degree in Mathematical Science from the University of Galway.
+I hold a First-Class Honours MSc in Statistics with Data Science from the University of Edinburgh and a First-Class Honours Bachelor's degree in Mathematical Science from the University of Galway.
 
 My interests include statistical modelling, Bayesian statistics, machine learning, biostatistics, as well as R & Python Programming.
 
