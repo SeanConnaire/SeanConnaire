@@ -1,16 +1,50 @@
-## Hi there 👋
 
-<!--
-**SeanConnaire/SeanConnaire** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, my name is Seán Connaire
 
-Here are some ideas to get you started:
+### Statistics with Data Science Graduate | University of Edinburgh
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a statistics and data science graduate with a strong mathematical background and an interest in applying statistical methods to real-world problems.
+
+I hold an MSc in Statistics with Data Science (Distinction) from the University of Edinburgh and a First Class Honours degree in Mathematical Science from the University of Galway.
+
+My interests include statistical modelling, Bayesian statistics, machine learning, biostatistics, as well as R & Python Programming.
+
+## Technical Skills
+
+- **Programming:** R, Python
+- **Statistics:** Statistical Modelling & Inference, Bayesian Statistics, Regression.
+- **Data Science:** Machine Learning, Data Analysis, Data Visualisation
+- **Other:** LaTeX, Microsoft Excel
+
+## Selected Projects
+
+### 1. [...]
+....
+
+**Methods:** ...
+**Tools:** ....
+
+[View Project](REPOSITORY-LINK)
+
+### 2. [...]
+....
+
+**Methods:** ...
+**Tools:** ....
+
+[View Project](REPOSITORY-LINK)
+
+### [...]
+....
+
+**Methods:** ...
+**Tools:** ....
+
+[View Project](REPOSITORY-LINK)
+
+## Contact
+
+- LinkedIn: [https://www.linkedin.com/in/seán-connaire-73a586263 ](LINKEDIN-LINK)
+- Email: [connairesean87@gmail.com](mailto:YOUR-EMAIL)
+
+
