@@ -18,29 +18,14 @@ My interests include statistical modelling, Bayesian statistics, machine learnin
 
 ## Selected Projects
 
-### 1. [...]
-....
-
-**Methods:** ...
-**Tools:** ....
-
-[View Project](REPOSITORY-LINK)
-
-### 2. [...]
-....
-
-**Methods:** ...
-**Tools:** ....
-
-[View Project](REPOSITORY-LINK)
-
-### 3. [...]
-....
-
-**Methods:** ...
-**Tools:** ....
-
-[View Project](REPOSITORY-LINK)
+| Project | Description |
+|---|---|
+| [1. Project Name](REPOSITORY-LINK) | Brief description of the project, research question and key findings. |
+| [2. Project Name](REPOSITORY-LINK) | Brief description of the project, research question and key findings. |
+| [3. Project Name](REPOSITORY-LINK) | Brief description of the project, research question and key findings. |
+| [4. Project Name](REPOSITORY-LINK) | Brief description of the project, research question and key findings. |
+| [5. Project Name](REPOSITORY-LINK) | Brief description of the project, research question and key findings. |
+| [6. Project Name](REPOSITORY-LINK) | Brief description of the project, research question and key findings. |
 
 ## Contact
 
