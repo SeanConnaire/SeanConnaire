@@ -34,7 +34,7 @@ My interests include statistical modelling, Bayesian statistics, machine learnin
 
 [View Project](REPOSITORY-LINK)
 
-### [...]
+### 3. [...]
 ....
 
 **Methods:** ...
